@@ -1,0 +1,24 @@
+.screen-container {
+    width: 100%;
+    max-width: 450px;
+    height: 100vh;
+    /* Mobile default */
+    background-color: var(--bg-color);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* Desktop Styles */
+@media (min-width: 480px) {
+    .screen-container {
+        height: 800px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        border-radius: 1px;
+        /* Subtle radius or none as per design which looks strict rectangular */
+        box-shadow: 0 4px 20px var(--shadow-color);
+    }
+}

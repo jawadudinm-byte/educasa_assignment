@@ -1,0 +1,62 @@
+.floating-label-input {
+    position: relative;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 14px;
+    font-family: 'Rubik', sans-serif;
+    color: var(--text-primary);
+    border: 1px solid var(--input-border);
+    border-radius: 6px;
+    background: white;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+}
+
+.form-label {
+    position: absolute;
+    left: 14px;
+    top: 14px;
+    padding: 0 4px;
+    /* Space around text to cover border */
+    color: var(--text-secondary);
+    font-size: 14px;
+    transition: all 0.2s ease;
+    pointer-events: none;
+    background: transparent;
+}
+
+/* 
+   When input has focus logic, OR has value (handled via placeholder shown logic usually, 
+   but React controlled inputs might need distinct class. 
+   css :not(:placeholder-shown) is good trick if we use placeholder=" " on input)
+*/
+.form-control:focus~.form-label,
+.form-control:not(:placeholder-shown)~.form-label {
+    top: -8px;
+    left: 10px;
+    font-size: 13px;
+    color: var(--primary-color);
+    background-color: white;
+    /* Breaks the border */
+    font-weight: 500;
+}
+
+/* If not focused but has value, label color should be normal but position up */
+.form-control:not(:focus):not(:placeholder-shown)~.form-label {
+    color: var(--primary-color);
+    /* Kept primary as per screenshot usually, or secondary. Screenshot 2 shows Purple label 'Email Address' */
+}
+
+.required-star {
+    color: var(--error-color);
+    margin-left: 2px;
+}

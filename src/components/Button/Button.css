@@ -1,0 +1,52 @@
+.btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-family: 'Rubik', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.1s ease, background-color 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+}
+
+
+.btn-light {
+    background-color: #edeef3;
+    /* Light purple/grey mix */
+    background-color: rgba(206, 186, 255, 0.3);
+    color: #1D2226;
+}
+
+.btn-grey {
+    background-color: #CBCBCB;
+    color: white;
+    margin-top: 14px;
+}
+
+.btn-secondary {
+    background-color: rgba(206, 186, 255, 0.4);
+    /* Light transparent purple from screenshot */
+    color: #1D2226;
+    font-weight: 600;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(206, 186, 255, 0.6);
+}
